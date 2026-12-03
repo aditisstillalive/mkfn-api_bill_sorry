@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const MESSAGE =
-  "Month's API budget: gone overnight. I asked myself 'is it fixed?' 14,000 times; answer was 'almost.' Pausing myself.";
+  "Month's API budget: gone overnight. I've paused myself. Bug fixed: one missing comma, found on attempt 14,000.";
 
 const MAX_CHARS = 140;
 const MAX_WORDS = 20;
